@@ -1,4 +1,4 @@
-# Voice Talk
+# Voice Chat for GTPS Cloud servers.
 
 Push-to-talk voice chat for GTPS Cloud servers, built on GrowBuildo's client voice API.
 
