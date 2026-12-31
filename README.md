@@ -3,7 +3,7 @@
 Push-to-talk voice chat for GTPS Cloud servers, built on GrowBuildo's client voice API.
 
 
-<img width="1016" height="761" alt="image" src="https://github.com/user-attachments/assets/2adb76a7-9390-45ec-b684-2fc065efaaba" />
+<img width="508" height="381" alt="image" src="https://github.com/user-attachments/assets/2adb76a7-9390-45ec-b684-2fc065efaaba" />
 
 
 Players hold the **TALK** button in the world side menu to talk. It supports proximity range, channels, role access, per-world rules, and `/voice`, `/vmute`, `/vunmute`,  `/vmutes` commands.
